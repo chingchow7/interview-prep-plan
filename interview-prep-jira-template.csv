@@ -1,0 +1,655 @@
+Work type,Summary,Description,Work item ID,Parent
+"Epic","Coding Interviews — Blind 75","Practice data structures and algorithms with Blind 75. Track problem patterns, timed attempts, explanations aloud, and review of missed problems. Outcome: consistently solve and explain interview problems under time constraints.","1",""
+"Story","Blind 75: Contains Duplicate","Difficulty: Easy  
+Pattern: Arrays & Hashing  
+Problem: https://leetcode.com/problems/contains-duplicate/  
+Blind 75 list: https://neetcode.io/practice/practice/blind75
+
+Done when: solve in Python, explain the approach and complexity, and record any point to revisit.","2","1"
+"Story","Blind 75: Valid Anagram","Difficulty: Easy  
+Pattern: Arrays & Hashing  
+Problem: https://leetcode.com/problems/valid-anagram/  
+Blind 75 list: https://neetcode.io/practice/practice/blind75
+
+Done when: solve in Python, explain the approach and complexity, and record any point to revisit.","3","1"
+"Story","Blind 75: Two Sum","Difficulty: Easy  
+Pattern: Arrays & Hashing  
+Problem: https://leetcode.com/problems/two-sum/  
+Blind 75 list: https://neetcode.io/practice/practice/blind75
+
+Done when: solve in Python, explain the approach and complexity, and record any point to revisit.","4","1"
+"Story","Blind 75: Group Anagrams","Difficulty: Medium  
+Pattern: Arrays & Hashing  
+Problem: https://leetcode.com/problems/group-anagrams/  
+Blind 75 list: https://neetcode.io/practice/practice/blind75
+
+Done when: solve in Python, explain the approach and complexity, and record any point to revisit.","5","1"
+"Story","Blind 75: Top K Frequent Elements","Difficulty: Medium  
+Pattern: Arrays & Hashing  
+Problem: https://leetcode.com/problems/top-k-frequent-elements/  
+Blind 75 list: https://neetcode.io/practice/practice/blind75
+
+Done when: solve in Python, explain the approach and complexity, and record any point to revisit.","6","1"
+"Story","Blind 75: Product of Array Except Self","Difficulty: Medium  
+Pattern: Arrays & Hashing  
+Problem: https://leetcode.com/problems/product-of-array-except-self/  
+Blind 75 list: https://neetcode.io/practice/practice/blind75
+
+Done when: solve in Python, explain the approach and complexity, and record any point to revisit.","7","1"
+"Story","Blind 75: Encode and Decode Strings","Difficulty: Medium  
+Pattern: Arrays & Hashing  
+Problem: https://www.lintcode.com/problem/659/  
+LeetCode: https://leetcode.com/problems/encode-and-decode-strings/  
+Blind 75 list: https://neetcode.io/practice/practice/blind75
+
+Done when: solve in Python, explain the approach and complexity, and record any point to revisit.","8","1"
+"Story","Blind 75: Longest Consecutive Sequence","Difficulty: Medium  
+Pattern: Arrays & Hashing  
+Problem: https://leetcode.com/problems/longest-consecutive-sequence/  
+Blind 75 list: https://neetcode.io/practice/practice/blind75
+
+Done when: solve in Python, explain the approach and complexity, and record any point to revisit.","9","1"
+"Story","Blind 75: Valid Palindrome","Difficulty: Easy  
+Pattern: Two Pointers  
+Problem: https://leetcode.com/problems/valid-palindrome/  
+Blind 75 list: https://neetcode.io/practice/practice/blind75
+
+Done when: solve in Python, explain the approach and complexity, and record any point to revisit.","10","1"
+"Story","Blind 75: 3Sum","Difficulty: Medium  
+Pattern: Two Pointers  
+Problem: https://leetcode.com/problems/3sum/  
+Blind 75 list: https://neetcode.io/practice/practice/blind75
+
+Done when: solve in Python, explain the approach and complexity, and record any point to revisit.","11","1"
+"Story","Blind 75: Container With Most Water","Difficulty: Medium  
+Pattern: Two Pointers  
+Problem: https://leetcode.com/problems/container-with-most-water/  
+Blind 75 list: https://neetcode.io/practice/practice/blind75
+
+Done when: solve in Python, explain the approach and complexity, and record any point to revisit.","12","1"
+"Story","Blind 75: Best Time to Buy And Sell Stock","Difficulty: Easy  
+Pattern: Sliding Window  
+Problem: https://leetcode.com/problems/best-time-to-buy-and-sell-stock/  
+Blind 75 list: https://neetcode.io/practice/practice/blind75
+
+Done when: solve in Python, explain the approach and complexity, and record any point to revisit.","13","1"
+"Story","Blind 75: Longest Substring Without Repeating Characters","Difficulty: Medium  
+Pattern: Sliding Window  
+Problem: https://leetcode.com/problems/longest-substring-without-repeating-characters/  
+Blind 75 list: https://neetcode.io/practice/practice/blind75
+
+Done when: solve in Python, explain the approach and complexity, and record any point to revisit.","14","1"
+"Story","Blind 75: Longest Repeating Character Replacement","Difficulty: Medium  
+Pattern: Sliding Window  
+Problem: https://leetcode.com/problems/longest-repeating-character-replacement/  
+Blind 75 list: https://neetcode.io/practice/practice/blind75
+
+Done when: solve in Python, explain the approach and complexity, and record any point to revisit.","15","1"
+"Story","Blind 75: Valid Parentheses","Difficulty: Easy  
+Pattern: Stack  
+Problem: https://leetcode.com/problems/valid-parentheses/  
+Blind 75 list: https://neetcode.io/practice/practice/blind75
+
+Done when: solve in Python, explain the approach and complexity, and record any point to revisit.","16","1"
+"Story","Blind 75: Find Minimum In Rotated Sorted Array","Difficulty: Medium  
+Pattern: Binary Search  
+Problem: https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/  
+Blind 75 list: https://neetcode.io/practice/practice/blind75
+
+Done when: solve in Python, explain the approach and complexity, and record any point to revisit.","17","1"
+"Story","Blind 75: Search In Rotated Sorted Array","Difficulty: Medium  
+Pattern: Binary Search  
+Problem: https://leetcode.com/problems/search-in-rotated-sorted-array/  
+Blind 75 list: https://neetcode.io/practice/practice/blind75
+
+Done when: solve in Python, explain the approach and complexity, and record any point to revisit.","18","1"
+"Story","Blind 75: Reverse Linked List","Difficulty: Easy  
+Pattern: Linked List  
+Problem: https://leetcode.com/problems/reverse-linked-list/  
+Blind 75 list: https://neetcode.io/practice/practice/blind75
+
+Done when: solve in Python, explain the approach and complexity, and record any point to revisit.","19","1"
+"Story","Blind 75: Merge Two Sorted Lists","Difficulty: Easy  
+Pattern: Linked List  
+Problem: https://leetcode.com/problems/merge-two-sorted-lists/  
+Blind 75 list: https://neetcode.io/practice/practice/blind75
+
+Done when: solve in Python, explain the approach and complexity, and record any point to revisit.","20","1"
+"Story","Blind 75: Reorder List","Difficulty: Medium  
+Pattern: Linked List  
+Problem: https://leetcode.com/problems/reorder-list/  
+Blind 75 list: https://neetcode.io/practice/practice/blind75
+
+Done when: solve in Python, explain the approach and complexity, and record any point to revisit.","21","1"
+"Story","Blind 75: Remove Nth Node From End of List","Difficulty: Medium  
+Pattern: Linked List  
+Problem: https://leetcode.com/problems/remove-nth-node-from-end-of-list/  
+Blind 75 list: https://neetcode.io/practice/practice/blind75
+
+Done when: solve in Python, explain the approach and complexity, and record any point to revisit.","22","1"
+"Story","Blind 75: Linked List Cycle","Difficulty: Easy  
+Pattern: Linked List  
+Problem: https://leetcode.com/problems/linked-list-cycle/  
+Blind 75 list: https://neetcode.io/practice/practice/blind75
+
+Done when: solve in Python, explain the approach and complexity, and record any point to revisit.","23","1"
+"Story","Blind 75: Invert Binary Tree","Difficulty: Easy  
+Pattern: Trees  
+Problem: https://leetcode.com/problems/invert-binary-tree/  
+Blind 75 list: https://neetcode.io/practice/practice/blind75
+
+Done when: solve in Python, explain the approach and complexity, and record any point to revisit.","24","1"
+"Story","Blind 75: Maximum Depth of Binary Tree","Difficulty: Easy  
+Pattern: Trees  
+Problem: https://leetcode.com/problems/maximum-depth-of-binary-tree/  
+Blind 75 list: https://neetcode.io/practice/practice/blind75
+
+Done when: solve in Python, explain the approach and complexity, and record any point to revisit.","25","1"
+"Story","Blind 75: Same Tree","Difficulty: Easy  
+Pattern: Trees  
+Problem: https://leetcode.com/problems/same-tree/  
+Blind 75 list: https://neetcode.io/practice/practice/blind75
+
+Done when: solve in Python, explain the approach and complexity, and record any point to revisit.","26","1"
+"Story","Blind 75: Subtree of Another Tree","Difficulty: Easy  
+Pattern: Trees  
+Problem: https://leetcode.com/problems/subtree-of-another-tree/  
+Blind 75 list: https://neetcode.io/practice/practice/blind75
+
+Done when: solve in Python, explain the approach and complexity, and record any point to revisit.","27","1"
+"Story","Blind 75: Lowest Common Ancestor of a Binary Search Tree","Difficulty: Medium  
+Pattern: Trees  
+Problem: https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/  
+Blind 75 list: https://neetcode.io/practice/practice/blind75
+
+Done when: solve in Python, explain the approach and complexity, and record any point to revisit.","28","1"
+"Story","Blind 75: Binary Tree Level Order Traversal","Difficulty: Medium  
+Pattern: Trees  
+Problem: https://leetcode.com/problems/binary-tree-level-order-traversal/  
+Blind 75 list: https://neetcode.io/practice/practice/blind75
+
+Done when: solve in Python, explain the approach and complexity, and record any point to revisit.","29","1"
+"Story","Blind 75: Validate Binary Search Tree","Difficulty: Medium  
+Pattern: Trees  
+Problem: https://leetcode.com/problems/validate-binary-search-tree/  
+Blind 75 list: https://neetcode.io/practice/practice/blind75
+
+Done when: solve in Python, explain the approach and complexity, and record any point to revisit.","30","1"
+"Story","Blind 75: Kth Smallest Element In a Bst","Difficulty: Medium  
+Pattern: Trees  
+Problem: https://leetcode.com/problems/kth-smallest-element-in-a-bst/  
+Blind 75 list: https://neetcode.io/practice/practice/blind75
+
+Done when: solve in Python, explain the approach and complexity, and record any point to revisit.","31","1"
+"Story","Blind 75: Construct Binary Tree From Preorder And Inorder Traversal","Difficulty: Medium  
+Pattern: Trees  
+Problem: https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/  
+Blind 75 list: https://neetcode.io/practice/practice/blind75
+
+Done when: solve in Python, explain the approach and complexity, and record any point to revisit.","32","1"
+"Story","Blind 75: Implement Trie Prefix Tree","Difficulty: Medium  
+Pattern: Tries  
+Problem: https://leetcode.com/problems/implement-trie-prefix-tree/  
+Blind 75 list: https://neetcode.io/practice/practice/blind75
+
+Done when: solve in Python, explain the approach and complexity, and record any point to revisit.","33","1"
+"Story","Blind 75: Design Add And Search Words Data Structure","Difficulty: Medium  
+Pattern: Tries  
+Problem: https://leetcode.com/problems/design-add-and-search-words-data-structure/  
+Blind 75 list: https://neetcode.io/practice/practice/blind75
+
+Done when: solve in Python, explain the approach and complexity, and record any point to revisit.","34","1"
+"Story","Blind 75: Combination Sum","Difficulty: Medium  
+Pattern: Backtracking  
+Problem: https://leetcode.com/problems/combination-sum/  
+Blind 75 list: https://neetcode.io/practice/practice/blind75
+
+Done when: solve in Python, explain the approach and complexity, and record any point to revisit.","35","1"
+"Story","Blind 75: Word Search","Difficulty: Medium  
+Pattern: Backtracking  
+Problem: https://leetcode.com/problems/word-search/  
+Blind 75 list: https://neetcode.io/practice/practice/blind75
+
+Done when: solve in Python, explain the approach and complexity, and record any point to revisit.","36","1"
+"Story","Blind 75: Number of Islands","Difficulty: Medium  
+Pattern: Graphs  
+Problem: https://leetcode.com/problems/number-of-islands/  
+Blind 75 list: https://neetcode.io/practice/practice/blind75
+
+Done when: solve in Python, explain the approach and complexity, and record any point to revisit.","37","1"
+"Story","Blind 75: Clone Graph","Difficulty: Medium  
+Pattern: Graphs  
+Problem: https://leetcode.com/problems/clone-graph/  
+Blind 75 list: https://neetcode.io/practice/practice/blind75
+
+Done when: solve in Python, explain the approach and complexity, and record any point to revisit.","38","1"
+"Story","Blind 75: Pacific Atlantic Water Flow","Difficulty: Medium  
+Pattern: Graphs  
+Problem: https://leetcode.com/problems/pacific-atlantic-water-flow/  
+Blind 75 list: https://neetcode.io/practice/practice/blind75
+
+Done when: solve in Python, explain the approach and complexity, and record any point to revisit.","39","1"
+"Story","Blind 75: Course Schedule","Difficulty: Medium  
+Pattern: Graphs  
+Problem: https://leetcode.com/problems/course-schedule/  
+Blind 75 list: https://neetcode.io/practice/practice/blind75
+
+Done when: solve in Python, explain the approach and complexity, and record any point to revisit.","40","1"
+"Story","Blind 75: Number of Connected Components In An Undirected Graph","Difficulty: Medium  
+Pattern: Graphs  
+Problem: https://www.lintcode.com/problem/3651/  
+LeetCode: https://leetcode.com/problems/number-of-connected-components-in-an-undirected-graph/  
+Blind 75 list: https://neetcode.io/practice/practice/blind75
+
+Done when: solve in Python, explain the approach and complexity, and record any point to revisit.","41","1"
+"Story","Blind 75: Graph Valid Tree","Difficulty: Medium  
+Pattern: Graphs  
+Problem: https://www.lintcode.com/problem/178/  
+LeetCode: https://leetcode.com/problems/graph-valid-tree/  
+Blind 75 list: https://neetcode.io/practice/practice/blind75
+
+Done when: solve in Python, explain the approach and complexity, and record any point to revisit.","42","1"
+"Story","Blind 75: Climbing Stairs","Difficulty: Easy  
+Pattern: 1-D Dynamic Programming  
+Problem: https://leetcode.com/problems/climbing-stairs/  
+Blind 75 list: https://neetcode.io/practice/practice/blind75
+
+Done when: solve in Python, explain the approach and complexity, and record any point to revisit.","43","1"
+"Story","Blind 75: House Robber","Difficulty: Medium  
+Pattern: 1-D Dynamic Programming  
+Problem: https://leetcode.com/problems/house-robber/  
+Blind 75 list: https://neetcode.io/practice/practice/blind75
+
+Done when: solve in Python, explain the approach and complexity, and record any point to revisit.","44","1"
+"Story","Blind 75: House Robber II","Difficulty: Medium  
+Pattern: 1-D Dynamic Programming  
+Problem: https://leetcode.com/problems/house-robber-ii/  
+Blind 75 list: https://neetcode.io/practice/practice/blind75
+
+Done when: solve in Python, explain the approach and complexity, and record any point to revisit.","45","1"
+"Story","Blind 75: Longest Palindromic Substring","Difficulty: Medium  
+Pattern: 1-D Dynamic Programming  
+Problem: https://leetcode.com/problems/longest-palindromic-substring/  
+Blind 75 list: https://neetcode.io/practice/practice/blind75
+
+Done when: solve in Python, explain the approach and complexity, and record any point to revisit.","46","1"
+"Story","Blind 75: Palindromic Substrings","Difficulty: Medium  
+Pattern: 1-D Dynamic Programming  
+Problem: https://leetcode.com/problems/palindromic-substrings/  
+Blind 75 list: https://neetcode.io/practice/practice/blind75
+
+Done when: solve in Python, explain the approach and complexity, and record any point to revisit.","47","1"
+"Story","Blind 75: Decode Ways","Difficulty: Medium  
+Pattern: 1-D Dynamic Programming  
+Problem: https://leetcode.com/problems/decode-ways/  
+Blind 75 list: https://neetcode.io/practice/practice/blind75
+
+Done when: solve in Python, explain the approach and complexity, and record any point to revisit.","48","1"
+"Story","Blind 75: Coin Change","Difficulty: Medium  
+Pattern: 1-D Dynamic Programming  
+Problem: https://leetcode.com/problems/coin-change/  
+Blind 75 list: https://neetcode.io/practice/practice/blind75
+
+Done when: solve in Python, explain the approach and complexity, and record any point to revisit.","49","1"
+"Story","Blind 75: Maximum Product Subarray","Difficulty: Medium  
+Pattern: 1-D Dynamic Programming  
+Problem: https://leetcode.com/problems/maximum-product-subarray/  
+Blind 75 list: https://neetcode.io/practice/practice/blind75
+
+Done when: solve in Python, explain the approach and complexity, and record any point to revisit.","50","1"
+"Story","Blind 75: Word Break","Difficulty: Medium  
+Pattern: 1-D Dynamic Programming  
+Problem: https://leetcode.com/problems/word-break/  
+Blind 75 list: https://neetcode.io/practice/practice/blind75
+
+Done when: solve in Python, explain the approach and complexity, and record any point to revisit.","51","1"
+"Story","Blind 75: Longest Increasing Subsequence","Difficulty: Medium  
+Pattern: 1-D Dynamic Programming  
+Problem: https://leetcode.com/problems/longest-increasing-subsequence/  
+Blind 75 list: https://neetcode.io/practice/practice/blind75
+
+Done when: solve in Python, explain the approach and complexity, and record any point to revisit.","52","1"
+"Story","Blind 75: Unique Paths","Difficulty: Medium  
+Pattern: 2-D Dynamic Programming  
+Problem: https://leetcode.com/problems/unique-paths/  
+Blind 75 list: https://neetcode.io/practice/practice/blind75
+
+Done when: solve in Python, explain the approach and complexity, and record any point to revisit.","53","1"
+"Story","Blind 75: Longest Common Subsequence","Difficulty: Medium  
+Pattern: 2-D Dynamic Programming  
+Problem: https://leetcode.com/problems/longest-common-subsequence/  
+Blind 75 list: https://neetcode.io/practice/practice/blind75
+
+Done when: solve in Python, explain the approach and complexity, and record any point to revisit.","54","1"
+"Story","Blind 75: Maximum Subarray","Difficulty: Medium  
+Pattern: Greedy  
+Problem: https://leetcode.com/problems/maximum-subarray/  
+Blind 75 list: https://neetcode.io/practice/practice/blind75
+
+Done when: solve in Python, explain the approach and complexity, and record any point to revisit.","55","1"
+"Story","Blind 75: Jump Game","Difficulty: Medium  
+Pattern: Greedy  
+Problem: https://leetcode.com/problems/jump-game/  
+Blind 75 list: https://neetcode.io/practice/practice/blind75
+
+Done when: solve in Python, explain the approach and complexity, and record any point to revisit.","56","1"
+"Story","Blind 75: Insert Interval","Difficulty: Medium  
+Pattern: Intervals  
+Problem: https://leetcode.com/problems/insert-interval/  
+Blind 75 list: https://neetcode.io/practice/practice/blind75
+
+Done when: solve in Python, explain the approach and complexity, and record any point to revisit.","57","1"
+"Story","Blind 75: Merge Intervals","Difficulty: Medium  
+Pattern: Intervals  
+Problem: https://leetcode.com/problems/merge-intervals/  
+Blind 75 list: https://neetcode.io/practice/practice/blind75
+
+Done when: solve in Python, explain the approach and complexity, and record any point to revisit.","58","1"
+"Story","Blind 75: Non Overlapping Intervals","Difficulty: Medium  
+Pattern: Intervals  
+Problem: https://leetcode.com/problems/non-overlapping-intervals/  
+Blind 75 list: https://neetcode.io/practice/practice/blind75
+
+Done when: solve in Python, explain the approach and complexity, and record any point to revisit.","59","1"
+"Story","Blind 75: Meeting Rooms","Difficulty: Easy  
+Pattern: Intervals  
+Problem: https://www.lintcode.com/problem/920/  
+LeetCode: https://leetcode.com/problems/meeting-rooms/  
+Blind 75 list: https://neetcode.io/practice/practice/blind75
+
+Done when: solve in Python, explain the approach and complexity, and record any point to revisit.","60","1"
+"Story","Blind 75: Meeting Rooms II","Difficulty: Medium  
+Pattern: Intervals  
+Problem: https://www.lintcode.com/problem/919/  
+LeetCode: https://leetcode.com/problems/meeting-rooms-ii/  
+Blind 75 list: https://neetcode.io/practice/practice/blind75
+
+Done when: solve in Python, explain the approach and complexity, and record any point to revisit.","61","1"
+"Story","Blind 75: Rotate Image","Difficulty: Medium  
+Pattern: Math & Geometry  
+Problem: https://leetcode.com/problems/rotate-image/  
+Blind 75 list: https://neetcode.io/practice/practice/blind75
+
+Done when: solve in Python, explain the approach and complexity, and record any point to revisit.","62","1"
+"Story","Blind 75: Spiral Matrix","Difficulty: Medium  
+Pattern: Math & Geometry  
+Problem: https://leetcode.com/problems/spiral-matrix/  
+Blind 75 list: https://neetcode.io/practice/practice/blind75
+
+Done when: solve in Python, explain the approach and complexity, and record any point to revisit.","63","1"
+"Story","Blind 75: Set Matrix Zeroes","Difficulty: Medium  
+Pattern: Math & Geometry  
+Problem: https://leetcode.com/problems/set-matrix-zeroes/  
+Blind 75 list: https://neetcode.io/practice/practice/blind75
+
+Done when: solve in Python, explain the approach and complexity, and record any point to revisit.","64","1"
+"Story","Blind 75: Number of 1 Bits","Difficulty: Easy  
+Pattern: Bit Manipulation  
+Problem: https://leetcode.com/problems/number-of-1-bits/  
+Blind 75 list: https://neetcode.io/practice/practice/blind75
+
+Done when: solve in Python, explain the approach and complexity, and record any point to revisit.","65","1"
+"Story","Blind 75: Counting Bits","Difficulty: Easy  
+Pattern: Bit Manipulation  
+Problem: https://leetcode.com/problems/counting-bits/  
+Blind 75 list: https://neetcode.io/practice/practice/blind75
+
+Done when: solve in Python, explain the approach and complexity, and record any point to revisit.","66","1"
+"Story","Blind 75: Reverse Bits","Difficulty: Easy  
+Pattern: Bit Manipulation  
+Problem: https://leetcode.com/problems/reverse-bits/  
+Blind 75 list: https://neetcode.io/practice/practice/blind75
+
+Done when: solve in Python, explain the approach and complexity, and record any point to revisit.","67","1"
+"Story","Blind 75: Missing Number","Difficulty: Easy  
+Pattern: Bit Manipulation  
+Problem: https://leetcode.com/problems/missing-number/  
+Blind 75 list: https://neetcode.io/practice/practice/blind75
+
+Done when: solve in Python, explain the approach and complexity, and record any point to revisit.","68","1"
+"Story","Blind 75: Sum of Two Integers","Difficulty: Medium  
+Pattern: Bit Manipulation  
+Problem: https://leetcode.com/problems/sum-of-two-integers/  
+Blind 75 list: https://neetcode.io/practice/practice/blind75
+
+Done when: solve in Python, explain the approach and complexity, and record any point to revisit.","69","1"
+"Epic","Python and Backend — Requests, HackerRank, FastAPI","Build practical Python and backend interview skills. Each story has a focused learning goal and a completion check. Use the REST API (Intermediate) assessment as a checkpoint for API client work, then build and explain one small FastAPI service.
+
+### Recommended order
+
+1. Python fundamentals
+2. Classes, dataclasses, and type hints
+3. Error handling, logging, and debugging
+4. Closures and decorators
+5. Generators and context managers
+6. Coroutines, await, tasks, and the event loop
+7. Asyncio vs threads vs processes
+8. Use requests to call REST APIs
+9. HackerRank REST API (Intermediate)
+10. Build a small FastAPI service
+11. Add CRUD and persistence
+12. Test success and failure cases
+13. Explain the project aloud
+
+### Optional depth
+
+* Concurrency safety: shared state, locks, queues, cancellation, and process boundaries
+
+Pull a realistic subset into each monthly sprint; the order is a learning path, not a requirement to finish everything before interviewing.","70",""
+"Story","Python fundamentals: collections, functions, comprehensions, and modules","Review lists, tuples, sets, dicts, slicing, comprehensions, functions, arguments, modules, and imports. Compare mutable and immutable values and common pitfalls with default arguments.
+
+Done when: explain these choices and write a short data-processing script without relying on a reference.  
+Reference: https://docs.python.org/3/tutorial/","71","70"
+"Story","Python classes: inheritance, dataclasses, and type hints","Review instance vs class attributes, methods, inheritance and composition, properties, dataclasses, and typing annotations. Be able to explain when a plain class, dataclass, or dict is suitable. Practice a small domain model.
+
+Done when: implement and explain a typed class and dataclass.  
+References: https://docs.python.org/3/tutorial/classes.html  
+https://docs.python.org/3/library/dataclasses.html  
+https://docs.python.org/3/library/typing.html","72","70"
+"Story","Python error handling: try/except/else/finally, custom exceptions, logging, and debugging","Learn exception hierarchy and catching specific exceptions; try/except/else/finally; raising and re-raising; exception chaining with raise ... from; custom exceptions; cleanup via with/context managers; logging useful context without hiding errors; and reading tracebacks. Practice distinguishing expected input errors from unexpected failures. Avoid bare except and silently swallowed exceptions.
+
+Done when: add reliable error handling to a small script that calls an API, handles timeouts and bad responses, logs useful context, and lets unexpected failures surface. Explain the control flow for success and failure.  
+References: https://docs.python.org/3/tutorial/errors.html  
+https://docs.python.org/3/library/logging.html","73","70"
+"Story","Python functions: closures, decorators, and functools.wraps","Learn first-class functions, lexical scope, closures, decorator syntax, decorator factories, and why functools.wraps preserves metadata. Implement a timing or retry decorator and explain how the wrapper receives arguments.
+
+Done when: write and explain a decorator from scratch.  
+References: https://docs.python.org/3/reference/compound_stmts.html#function-definitions  
+https://docs.python.org/3/library/functools.html#functools.wraps","74","70"
+"Story","Python iteration: iterators, generators, and context managers","Learn the iterable/iterator protocol, yield and lazy iteration, generator expressions, with statements, and writing a context manager with contextlib. Explain how these help with streaming data and resource cleanup.
+
+Done when: implement a generator and a context manager and explain their behavior.  
+References: https://docs.python.org/3/tutorial/classes.html#iterators  
+https://docs.python.org/3/library/contextlib.html","75","70"
+"Story","Python async: coroutine functions vs coroutine objects, await, tasks, and the event loop","Learn the difference between an async function, the coroutine object created by calling it, and a Task scheduled on the event loop. Practice await, asyncio.create_task, gathering concurrent I/O, cancellation and timeouts. Explain cooperative scheduling and why blocking synchronous I/O or CPU-heavy work can stall an async endpoint.
+
+Done when: write a small concurrent I/O example; explain what executes at each step and identify a blocking call in a FastAPI endpoint.  
+References: https://docs.python.org/3/library/asyncio-task.html  
+https://docs.python.org/3/library/asyncio-eventloop.html","76","70"
+"Story","Python concurrency: asyncio vs threads vs processes, GIL, I/O-bound vs CPU-bound work","Compare cooperative asyncio tasks, OS threads, and separate processes. Know when each helps with I/O-bound and CPU-bound tasks, the overhead and memory-sharing tradeoffs, and how ThreadPoolExecutor and ProcessPoolExecutor are used. Understand the GIL in default CPython and that optional free-threaded builds change the threading story.
+
+Done when: choose an approach for three examples (many HTTP calls, blocking file/network I/O, CPU-heavy computation) and justify the choice.  
+References: https://docs.python.org/3/library/threading.html  
+https://docs.python.org/3/library/multiprocessing.html  
+https://docs.python.org/3/library/concurrent.futures.html  
+https://docs.python.org/3/howto/free-threading-python.html","77","70"
+"Story","Use Python requests for REST APIs: parameters, pagination, timeouts, and response errors","Build a small Python client for a public REST API. Practice GET requests with query parameters and headers; parse JSON; traverse paginated results; set a timeout; handle non-2xx responses and malformed or missing data. Reuse the Python error-handling story (EIP-111) rather than swallowing failures.
+
+Done when: fetch multiple pages, transform the results, and explain how the script handles a timeout or error response.  
+Starting point: https://requests.readthedocs.io/en/stable/user/quickstart/","78","70"
+"Story","Complete HackerRank REST API (Intermediate) certification and review gaps","Review fetching and processing API data with query parameters and pagination, then take HackerRank's timed REST API (Intermediate) assessment. Record the concepts that caused difficulty and revisit them with a short follow-up exercise.
+
+Done when: complete the assessment and record what to review, whether or not it is passed on the first attempt.  
+Certification: https://www.hackerrank.com/skills-verification/rest_api_intermediate","79","70"
+"Story","Build a small FastAPI service: routes, request models, validation, and responses","Pick a small domain such as a reading list or job application tracker. Create GET and POST endpoints, typed request and response models, validation, useful status codes, and clear API documentation. Keep the service small enough to explain in an interview.
+
+Done when: run the service locally, exercise the endpoints, and explain its request/response flow.  
+Starting point: https://fastapi.tiangolo.com/tutorial/","80","70"
+"Story","Add CRUD and simple database persistence to the FastAPI service","Extend the small API with create, list/get, update, and delete operations backed by SQLite or another simple relational database. Model the data, handle missing records, and keep database access separate from route logic. Avoid introducing deployment or production infrastructure unless it serves a specific interview target.
+
+Done when: data survives a service restart and all CRUD endpoints behave as expected.  
+Starting point: https://fastapi.tiangolo.com/tutorial/sql-databases/","81","70"
+"Story","Test FastAPI behavior: success, validation errors, missing records, and dependency failures","Write automated tests for successful requests, invalid payloads, missing records, and a failing external API or database. Check status codes and response bodies; use test fixtures and mocks for dependencies. Make error responses useful without exposing internal details.
+
+Done when: run the test suite and explain what each failure case verifies.  
+Reference: https://fastapi.tiangolo.com/tutorial/testing/","82","70"
+"Story","Explain the Python API project aloud: design choices, tradeoffs, and improvements","Prepare a concise walkthrough of the FastAPI service: what it does, API endpoints, data model, validation, error handling, persistence, tests, and one improvement for more users or traffic. Be ready to explain why each component was chosen and what was intentionally simple.
+
+Done when: deliver a 5–10 minute walkthrough without reading notes and answer follow-up questions about failures or scaling.  
+Related work: build the API, add persistence, and test success and failure cases.","83","70"
+"Story","Optional: Python concurrency safety — shared state, locks, queues, cancellation, and process boundaries","Learn race conditions, thread locks, thread-safe queues, the fact that processes have separate memory, and ways to pass work/results between processes. In asyncio, practice cancellation and cleanup and understand why tasks need explicit coordination. Keep examples small and focused on correctness.
+
+Done when: identify a shared-state bug, fix it with an appropriate synchronization or message-passing approach, and explain how cancellation cleans up resources.  
+References: https://docs.python.org/3/library/threading.html  
+https://docs.python.org/3/library/queue.html  
+https://docs.python.org/3/library/multiprocessing.html  
+https://docs.python.org/3/library/asyncio-task.html","84","70"
+"Epic","System Design — HelloInterview and Primer","HelloInterview is the starting point. Each ticket says what to learn and links to the relevant course section. Go deeper only when an interview question or mock reveals a gap. Use the Systems Design Primer as an optional reference.
+
+Recommended order for the core path (pull a manageable set into each monthly sprint):
+
+### Start
+
+1. Introduction
+2. How to Prepare
+3. Delivery Framework
+
+### Foundations
+
+4. Networking Essentials
+5. API Design
+6. Data Modeling
+7. Database Indexing
+8. Numbers to Know
+9. Caching
+10. Sharding
+11. Consistent Hashing
+12. CAP Theorem
+
+### Apply the patterns
+
+13. Choose storage, cache, queue, and search by requirements
+14. Scaling Reads
+15. Scaling Writes
+16. Real-time Updates
+17. Dealing with Contention
+18. Multi-step Processes
+19. Handling Large Blobs
+20. Managing Long Running Tasks
+
+### Practice
+
+21. Choose practice designs
+
+Practice a full design aloud after the foundations and again after the patterns.","85",""
+"Story","System Design: Introduction","What to learn: Understand what a system design interview assesses: clarify an ambiguous problem, propose a workable design, explain tradeoffs, and communicate aloud.
+
+Starting point (HelloInterview section): https://www.hellointerview.com/learn/system-design/in-a-hurry/introduction
+
+Done when: explain the topic in your own words and apply it to one design. Follow a more detailed article only if a practice question reveals a gap.","86","85"
+"Story","System Design: How to Prepare","What to learn: Plan a manageable prep cadence: learn the framework and foundations, then practice complete designs aloud and review weak spots. Use this ticket to set a realistic monthly scope.
+
+Starting point (HelloInterview section): https://www.hellointerview.com/learn/system-design/in-a-hurry/introduction
+
+Done when: explain the topic in your own words and apply it to one design. Follow a more detailed article only if a practice question reveals a gap.","87","85"
+"Story","System Design: Delivery Framework","What to learn: Practice a repeatable interview flow: clarify requirements and scale, define the API/data model, sketch the high-level design, then dive into bottlenecks and tradeoffs without losing time.
+
+Starting point (HelloInterview section): https://www.hellointerview.com/learn/system-design/in-a-hurry/delivery
+
+Done when: explain the topic in your own words and apply it to one design. Follow a more detailed article only if a practice question reveals a gap.","88","85"
+"Story","System Design: Networking Essentials","What to learn: Know the path of a request: DNS, HTTP, load balancers, latency, bandwidth, and where a network bottleneck might occur.
+
+Starting point (HelloInterview section): https://www.hellointerview.com/learn/system-design/in-a-hurry/core-concepts
+
+Done when: explain the topic in your own words and apply it to one design. Follow a more detailed article only if a practice question reveals a gap.","89","85"
+"Story","System Design: API Design","What to learn: Define useful API endpoints, request/response shapes, pagination, idempotency, and error behavior for a sample service.
+
+Starting point (HelloInterview section): https://www.hellointerview.com/learn/system-design/in-a-hurry/core-concepts
+
+Done when: explain the topic in your own words and apply it to one design. Follow a more detailed article only if a practice question reveals a gap.","90","85"
+"Story","System Design: Data Modeling","What to learn: Identify entities, relationships, access patterns, and data constraints before choosing tables or storage. Sketch a model for one practice design.
+
+Starting point (HelloInterview section): https://www.hellointerview.com/learn/system-design/in-a-hurry/core-concepts
+
+Done when: explain the topic in your own words and apply it to one design. Follow a more detailed article only if a practice question reveals a gap.","91","85"
+"Story","System Design: Database Indexing","What to learn: Know how an index speeds a query, its write/storage cost, and how to choose indexes from access patterns.
+
+Starting point (HelloInterview section): https://www.hellointerview.com/learn/system-design/in-a-hurry/core-concepts
+
+Done when: explain the topic in your own words and apply it to one design. Follow a more detailed article only if a practice question reveals a gap.","92","85"
+"Story","System Design: Numbers to Know","What to learn: Practice rough scale estimates for requests, storage, throughput, and latency; use orders of magnitude to guide the design without over-optimizing.
+
+Starting point (HelloInterview section): https://www.hellointerview.com/learn/system-design/in-a-hurry/core-concepts
+
+Done when: explain the topic in your own words and apply it to one design. Follow a more detailed article only if a practice question reveals a gap.","93","85"
+"Story","System Design: Caching","What to learn: Explain what to cache, where to cache it, expiration/invalidation, stale data, and the performance/consistency tradeoff.
+
+Starting point (HelloInterview section): https://www.hellointerview.com/learn/system-design/in-a-hurry/core-concepts
+
+Done when: explain the topic in your own words and apply it to one design. Follow a more detailed article only if a practice question reveals a gap.","94","85"
+"Story","System Design: Sharding","What to learn: Explain when data partitioning becomes necessary, how to choose a partition key, and the risk of hotspots and cross-shard queries.
+
+Starting point (HelloInterview section): https://www.hellointerview.com/learn/system-design/in-a-hurry/core-concepts
+
+Done when: explain the topic in your own words and apply it to one design. Follow a more detailed article only if a practice question reveals a gap.","95","85"
+"Story","System Design: Consistent Hashing","What to learn: Understand the basic purpose of consistent hashing for assigning keys across changing nodes and when a simpler partition scheme suffices.
+
+Starting point (HelloInterview section): https://www.hellointerview.com/learn/system-design/in-a-hurry/core-concepts
+
+Done when: explain the topic in your own words and apply it to one design. Follow a more detailed article only if a practice question reveals a gap.","96","85"
+"Story","System Design: CAP Theorem","What to learn: Explain the consistency/availability tradeoff during a network partition and how the application's requirements guide the decision.
+
+Starting point (HelloInterview section): https://www.hellointerview.com/learn/system-design/in-a-hurry/core-concepts
+
+Done when: explain the topic in your own words and apply it to one design. Follow a more detailed article only if a practice question reveals a gap.","97","85"
+"Story","System Design: choose storage, cache, queue, and search by requirements","What to learn: Compare the role of a relational database, NoSQL database, cache, message queue/stream, and search index. For one practice design, justify which are actually needed and what tradeoff each introduces. Product names are optional examples.
+
+Starting point (HelloInterview section): https://www.hellointerview.com/learn/system-design/in-a-hurry/key-technologies
+
+Done when: explain the topic in your own words and apply it to one design. Follow a more detailed article only if a practice question reveals a gap.","98","85"
+"Story","System Design: Scaling Reads","What to learn: Identify read bottlenecks and consider caching, replicas, pagination, and precomputation with their freshness tradeoffs.
+
+Starting point (HelloInterview section): https://www.hellointerview.com/learn/system-design/in-a-hurry/patterns
+
+Done when: explain the topic in your own words and apply it to one design. Follow a more detailed article only if a practice question reveals a gap.","99","85"
+"Story","System Design: Scaling Writes","What to learn: Identify write bottlenecks and consider batching, queues, partitioning, and asynchronous processing with their durability/latency tradeoffs.
+
+Starting point (HelloInterview section): https://www.hellointerview.com/learn/system-design/in-a-hurry/patterns
+
+Done when: explain the topic in your own words and apply it to one design. Follow a more detailed article only if a practice question reveals a gap.","100","85"
+"Story","System Design: Real-time Updates","What to learn: Explain push vs pull for updates, WebSockets or long polling at a high level, and what changes when many clients need fresh data.
+
+Starting point (HelloInterview section): https://www.hellointerview.com/learn/system-design/in-a-hurry/patterns
+
+Done when: explain the topic in your own words and apply it to one design. Follow a more detailed article only if a practice question reveals a gap.","101","85"
+"Story","System Design: Dealing with Contention","What to learn: Identify races around limited inventory or shared resources and compare simple ways to prevent double booking or conflicting updates.
+
+Starting point (HelloInterview section): https://www.hellointerview.com/learn/system-design/in-a-hurry/patterns
+
+Done when: explain the topic in your own words and apply it to one design. Follow a more detailed article only if a practice question reveals a gap.","102","85"
+"Story","System Design: Multi-step Processes","What to learn: Break a multi-step operation into steps, handle retries and partial failure, and explain idempotency and compensation at a high level.
+
+Starting point (HelloInterview section): https://www.hellointerview.com/learn/system-design/in-a-hurry/patterns
+
+Done when: explain the topic in your own words and apply it to one design. Follow a more detailed article only if a practice question reveals a gap.","103","85"
+"Story","System Design: Handling Large Blobs","What to learn: Explain where large files live, metadata vs object storage, upload/download flow, and how a CDN helps delivery.
+
+Starting point (HelloInterview section): https://www.hellointerview.com/learn/system-design/in-a-hurry/patterns
+
+Done when: explain the topic in your own words and apply it to one design. Follow a more detailed article only if a practice question reveals a gap.","104","85"
+"Story","System Design: Managing Long Running Tasks","What to learn: Move long-running work out of a request path; explain jobs, queues, workers, retries, progress, and failure handling.
+
+Starting point (HelloInterview section): https://www.hellointerview.com/learn/system-design/in-a-hurry/patterns
+
+Done when: explain the topic in your own words and apply it to one design. Follow a more detailed article only if a practice question reveals a gap.","105","85"
+"Story","System Design: Question Breakdowns — choose practice designs","What to learn: Choose two or three example designs from the breakdowns (for example Bitly, Dropbox, or Ticketmaster). Attempt each aloud before reading the worked solution. Record requirements, high-level design, bottlenecks, and one improvement.
+
+Starting point (HelloInterview section): https://www.hellointerview.com/learn/system-design/in-a-hurry/problem-breakdowns
+
+Done when: explain the topic in your own words and apply it to one design. Follow a more detailed article only if a practice question reveals a gap.","106","85"
+"Epic","Behavioral Interviews and Project Stories","Prepare concise STAR stories for ownership, conflict, ambiguity, failure, collaboration, and impact. Rehearse resume and project walkthroughs, then tailor examples to target roles. Outcome: a reusable story bank with clear evidence and reflection.","107",""
+"Epic","Mock Interviews and Feedback","Schedule coding, system design, and behavioral mock interviews. Record feedback, revisit weak areas, and repeat timed practice. Outcome: measurable improvement and interview readiness.","108",""
+"Epic","Career Prep","Keep resume and professional profile ready for applications and interviews.","109",""
+"Story","Update resume","Revise experience and impact bullets, confirm dates and skills, and tailor the resume to target roles.","110","109"
+"Story","Update LinkedIn profile","Align headline, About, experience, skills, and featured work with the updated resume.","111","109"
+
